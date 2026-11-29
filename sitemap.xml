@@ -2,37 +2,97 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://avukatsafakyilmaz.com/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://avukatsafakyilmaz.com/hizmetler</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://avukatsafakyilmaz.com/makaleler</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://avukatsafakyilmaz.com/hakkimizda</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avukatsafakyilmaz.com/randevu</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avukatsafakyilmaz.com/iletisim</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-kira-tespit-davasi</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-ceza-davalarinda-uzlastirma</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-ise-iade-davasi</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-mirasin-reddi</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-velayet-davasi</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-avukat-hukuki-surec-rehberi</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-ticari-davalarda-zorunlu-arabuluculuk</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-tutuklamaya-itiraz</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-icra-takibine-itiraz</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-ortakligin-giderilmesi-davasi</loc>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -93,36 +153,6 @@
   <url>
     <loc>https://avukatsafakyilmaz.com/makaleler/miras-sakli-pay-tenkis-davasi</loc>
     <lastmod>2026-03-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-avukat-hukuki-surec-rehberi</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-ticari-davalarda-zorunlu-arabuluculuk</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-tutuklamaya-itiraz</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-icra-takibine-itiraz</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://avukatsafakyilmaz.com/makaleler/gaziantep-ortakligin-giderilmesi-davasi</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
