@@ -597,6 +597,16 @@ nav.site-nav.scrolled {
   box-shadow: 0 8px 24px rgba(184, 146, 58, .3);
   border: 3px solid rgba(255, 255, 255, .1);
 }
+.avatar-photo {
+  width: 150px; height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  margin: 0 auto 1.4rem;
+  display: block;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .28);
+  border: 3px solid rgba(184, 146, 58, .55);
+}
 .profile-box h3 {
   font-family: var(--font-serif);
   font-size: 1.45rem;
